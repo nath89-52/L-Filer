@@ -86,10 +86,11 @@ La licence du projet sera précisée ici lorsque le choix de licence sera finali
 
 
 # test tkt
-
+```bash
 winget install Python.Python.3.12
 winget install Git.Git
-
+```
+```bash
 cd $HOME\Documents
 git clone --branch Phase_test https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
 cd L-Filer-phase-test
@@ -99,3 +100,4 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 pip install -e ".[dev]"
 pytest
 python -m l_filer
+```
