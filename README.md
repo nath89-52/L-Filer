@@ -92,7 +92,7 @@ winget install Git.Git
 ```
 ```bash
 cd $HOME\Documents
-git clone --branch Phase_test https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
+git clone https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
 cd L-Filer-phase-test
 py -m venv .venv
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
