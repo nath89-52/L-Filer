@@ -81,3 +81,20 @@ Avant de proposer une modification importante, ouvrez une issue afin de discuter
 ## Licence
 
 La licence du projet sera précisée ici lorsque le choix de licence sera finalisé.
+
+
+
+
+#test tkt
+winget install Python.Python.3.12
+winget install Git.Git
+
+cd $HOME\Documents
+git clone --branch Phase_test https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
+cd L-Filer-phase-test
+py -m venv .venv
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+.venv\Scripts\activate
+pip install -e ".[dev]"
+pytest
+python -m l_filer
