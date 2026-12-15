@@ -35,59 +35,41 @@ L'application fournit une architecture permettant de développer des modules sé
 
 ## Installation pour le développemen
 <details>
-  <summary><h1>Windows:</h1></summary>
-  Prérequis : Python 3.10 ou plus récent et Git.
-  ```bash
-  winget install Python.Python.3.12
-  winget install Git.Git
-  ```
-  ```bash
-  cd $HOME\Documents
-  git clone https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
-  cd L-Filer-phase-test
-  py -m venv .venv
-  Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-  .venv\Scripts\activate
-  pip install -e ".[dev]"
-  pytest
-  python -m l_filer
-  ```
+<summary><h1>Windows:</h1></summary>
 
-
-
-Clonez le dépôt puis installez le projet dans un environnement virtuel :
-
+Prérequis : Python 3.10 ou plus récent et Git.
 ```bash
-git clone https://github.com/nath89-52/L-Filer.git
-cd L-Filer
-
-python -m venv .venv
+winget install Python.Python.3.12
+winget install Git.Git
 ```
-
-Activez l'environnement virtuel :
-
-**Linux**
 ```bash
-source .venv/bin/activate
-```
-
-**Windows (PowerShell)**
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-Installez L-Filer en mode développement et lancez-le :
-
-```bash
-python -m pip install -e .
+cd $HOME\Documents
+git clone https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
+cd L-Filer-phase-test
+py -m venv .venv
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+.venv\Scripts\activate
+pip install -e ".[dev]"
+pytest
 python -m l_filer
 ```
 
-Pour installer les outils de développement et lancer les tests :
+<details>
+<summary><h1>Arch Linux:</h1></summary>
 
+Prérequis : Python 3.10 ou plus récent et Git.
 ```bash
-python -m pip install -e ".[dev]"
+sudo pacman -S --needed git python
+```
+```bash
+cd ~/Documents/Project
+git clone --branch Phase_test https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
+cd L-Filer-phase-test
+python -m venv .venv
+source .venv/bin/activate.fish
+pip install -e ".[dev]"
 pytest
+python -m l_filer
 ```
 
 ## Contribuer
