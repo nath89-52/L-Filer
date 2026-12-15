@@ -35,7 +35,7 @@ L'application fournit une architecture permettant de développer des modules sé
 
 ## Installation pour le développemen
 <details>
-<summary><h1>Windows:</h1></summary>
+<summary><h3>Windows:</h3></summary>
 
 Prérequis : Python 3.10 ou plus récent et Git.
 ```bash
