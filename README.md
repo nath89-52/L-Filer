@@ -53,6 +53,7 @@ pip install -e ".[dev]"
 pytest
 python -m l_filer
 ```
+</details>
 
 <details>
 <summary><h1>Arch Linux:</h1></summary>
@@ -71,6 +72,7 @@ pip install -e ".[dev]"
 pytest
 python -m l_filer
 ```
+</details>
 
 ## Contribuer
 
