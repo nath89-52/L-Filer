@@ -64,7 +64,7 @@ sudo pacman -S --needed git python
 ```
 ```bash
 cd ~/Documents/Project
-git clone --branch Phase_test https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
+git clone https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
 cd L-Filer-phase-test
 python -m venv .venv
 source .venv/bin/activate.fish
