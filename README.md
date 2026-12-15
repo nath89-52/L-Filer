@@ -83,9 +83,3 @@ Avant de proposer une modification importante, ouvrez une issue afin de discuter
 ## Licence
 
 La licence du projet sera précisée ici lorsque le choix de licence sera finalisé.
-
-
-
-
-# test tkt
-
