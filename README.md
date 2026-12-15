@@ -56,7 +56,7 @@ python -m l_filer
 </details>
 
 <details>
-<summary><h1>Arch Linux:</h1></summary>
+<summary><h3>Arch Linux:</h3></summary>
 
 Prérequis : Python 3.10 ou plus récent et Git.
 ```bash
