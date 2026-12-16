@@ -80,3 +80,30 @@ def test_skip_hidden(tmp_path):
     write(tmp_path / ".c.txt", b"hello")
     assert find_duplicates([tmp_path], skip_hidden=True).groups == []
     assert len(find_duplicates([tmp_path]).groups) == 1
+
+
+def test_name_mode_groups_same_name_even_with_different_content(tmp_path):
+    write(tmp_path / "one" / "photo.jpg", b"first")
+    write(tmp_path / "two" / "photo.jpg", b"other-content")
+    result = find_duplicates([tmp_path], mode="name")
+    assert len(result.groups) == 1
+    assert {p.parent.name for p in result.groups[0].files} == {"one", "two"}
+    assert result.groups[0].wasted == len(b"first")
+
+
+def test_size_mode_groups_same_size(tmp_path):
+    write(tmp_path / "a.bin", b"abcd")
+    write(tmp_path / "b.bin", b"wxyz")
+    assert len(find_duplicates([tmp_path], mode="size").groups) == 1
+
+
+def test_name_size_mode_requires_both(tmp_path):
+    write(tmp_path / "one" / "same.txt", b"1234")
+    write(tmp_path / "two" / "same.txt", b"12345")
+    write(tmp_path / "three" / "other.txt", b"1234")
+    assert find_duplicates([tmp_path], mode="name_size").groups == []
+
+
+def test_invalid_detection_mode_is_rejected(tmp_path):
+    with pytest.raises(ValueError):
+        find_duplicates([tmp_path], mode="unknown")

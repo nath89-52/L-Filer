@@ -10,7 +10,7 @@ class DuplicateFinderModule(BaseModule):
         id="duplicate_finder",
         name="Détecteur de doublons",
         version="0.1.0",
-        description="Trouve les fichiers identiques dans un dossier",
+        description="Recherche des fichiers identiques ou des candidats dans plusieurs dossiers",
         icon="icon.svg",
     )
 
