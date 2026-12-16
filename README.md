@@ -44,8 +44,8 @@ winget install Git.Git
 ```
 ```bash
 cd $HOME\Documents
-git clone https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
-cd L-Filer-phase-test
+git clone https://github.com/nath89-52/L-Filer.git L-Filer
+cd L-Filer
 py -m venv .venv
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 .venv\Scripts\activate
@@ -63,9 +63,9 @@ Prérequis : Python 3.10 ou plus récent et Git.
 sudo pacman -S --needed git python
 ```
 ```bash
-cd ~/Documents/Project
-git clone https://github.com/nath89-52/L-Filer.git L-Filer-phase-test
-cd L-Filer-phase-test
+cd ~/Documents
+git clone https://github.com/nath89-52/L-Filer.git L-Filer
+cd L-Filer
 python -m venv .venv
 source .venv/bin/activate.fish
 pip install -e ".[dev]"
