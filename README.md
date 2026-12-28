@@ -1,47 +1,52 @@
 # L-Filer
 
-**Un environnement de gestion de fichiers modulaire, personnalisable et open source.**
+[🇬🇧 English](README.md) | [🇫🇷 Français](README.fr.md)
 
-L-Filer est une application de bureau conçue pour réunir des outils de gestion de fichiers dans une interface unique. Son architecture repose sur des modules indépendants : chacun peut être activé, désactivé et développé séparément.
+**A modular, customizable, open-source file management environment.**
 
-Le projet vise Windows et Linux et privilégie une expérience locale, native et personnalisable.
+L-Filer is a desktop application designed to bring file management tools together in a single interface. Its architecture is based on independent modules: each one can be enabled, disabled, and developed separately.
 
-## Fonctionnalités
+The project targets Windows and Linux and focuses on a local, native, customizable experience.
 
-- **Architecture modulaire** — les fonctionnalités sont organisées en modules indépendants.
-- **Interface personnalisable** — choisissez et organisez vos modules, réordonnez la barre latérale et épinglez vos favoris.
-- **Thèmes** — thèmes intégrés et personnalisations de couleurs, de typographie, de densité et de zoom.
-- **Personnalisation par module** — les modules peuvent adapter leur apparence au thème global ou définir leurs propres réglages visuels.
-- **Gestion des thèmes** — enregistrez, importez et exportez vos thèmes, et suivez éventuellement le mode clair/sombre du système.
-- **Raccourcis configurables** — personnalisez les raccourcis clavier disponibles.
-- **Préférences persistantes** — vos choix d'interface et de configuration sont sauvegardés.
-- **Animations optionnelles** — désactivez-les si vous préférez une interface plus sobre.
+## Features
+
+- **Modular architecture** — features are organized into independent modules.
+- **Customizable interface** — choose and organize your modules, rearrange the sidebar, and pin your favorites.
+- **Themes** — built-in themes and customization options for colors, typography, density, and zoom.
+- **Per-module customization** — modules can adapt their appearance to the global theme or define their own visual settings.
+- **Theme management** — save, import, and export themes, and optionally follow the system's light/dark mode.
+- **Configurable shortcuts** — customize the available keyboard shortcuts.
+- **Persistent preferences** — your interface and configuration choices are saved.
+- **Optional animations** — disable them if you prefer a more minimal interface.
 
 ## Modules
 
-L-Filer est pensé pour accueillir différents outils autour des fichiers, par exemple :
+L-Filer is designed to host various file-related tools, for example:
 
-- analyse et recherche de fichiers en double ;
-- organisation automatique de fichiers ;
-- sauvegarde et gestion de backups.
+- duplicate file analysis and search;
+- automatic file organization;
+- backup and backup management.
 
-L'application fournit une architecture permettant de développer des modules séparément. Les idées ci-dessus décrivent des usages possibles et ne signifient pas que chaque module est déjà inclus.
+The application provides an architecture for developing modules separately. The ideas above describe possible use cases and do not mean that every module is already included.
 
 ## Technologies
 
 - Python 3.10+
 - PySide6 / Qt
-- [pytest](https://pytest.org/) pour les tests
+- [pytest](https://pytest.org/) for testing
 
-## Installation pour le développemen
+## Development installation
+
 <details>
 <summary><h3>Windows:</h3></summary>
 
-Prérequis : Python 3.10 ou plus récent et Git.
+Requirements: Python 3.10 or later and Git.
+
 ```bash
 winget install Python.Python.3.12
 winget install Git.Git
 ```
+
 ```bash
 cd $HOME\Documents
 git clone https://github.com/nath89-52/L-Filer.git L-Filer
@@ -58,10 +63,12 @@ python -m l_filer
 <details>
 <summary><h3>Arch Linux:</h3></summary>
 
-Prérequis : Python 3.10 ou plus récent et Git.
+Requirements: Python 3.10 or later and Git.
+
 ```bash
 sudo pacman -S --needed git python
 ```
+
 ```bash
 cd ~/Documents
 git clone https://github.com/nath89-52/L-Filer.git L-Filer
@@ -74,12 +81,12 @@ python -m l_filer
 ```
 </details>
 
-## Contribuer
+## Contributing
 
-L-Filer est un projet open source en développement. Les contributions, idées de modules, retours de bugs et améliorations sont les bienvenus.
+L-Filer is an open-source project under development. Contributions, module ideas, bug reports, and improvements are welcome.
 
-Avant de proposer une modification importante, ouvrez une issue afin de discuter de l'idée.
+Before proposing a major change, please open an issue to discuss the idea.
 
-## Licence
+## License
 
-La licence du projet sera précisée ici lorsque le choix de licence sera finalisé.
+The project's license will be specified here once the licensing decision has been finalized.
